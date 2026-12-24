@@ -1,0 +1,1220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>ECO TACTICAL WILD CHILE — Expediciones, Filosofía Salvaje y Plan Operativo</title>
+<meta name="description" content="Eco Tactical Wild de Promlandchile S.P.A. (Santiago, Chile). Expediciones guiadas, filosofía salvaje, plan operativo de 15 puntos, programa intensivo táctico, módulo legal de polígono DGMN (Ley 17.798), beneficios y credencial digital." />
+<style>
+:root {
+  /* Paleta Oscuro Carbón y Verde Oliva (Eco Tactical Wild Chile) */
+  --bg-deep: #0d0f0d;
+  --bg-surface: #151915;
+  --bg-card: #1a1f1a;
+  --bg-card-hover: #212821;
+  --border: #2a3128;
+  --border-bright: #3c4738;
+  --accent: #6b7d42;
+  --accent-strong: #4a572c;
+  --accent-lime: #899e57;
+  --text-main: #f0f2ee;
+  --text-muted: #b5bcb0;
+  --text-dim: #7d8578;
+  --warning: #d9a036;
+  --warning-bg: rgba(217, 160, 54, 0.12);
+  --danger: #d96b6b;
+  --radius: 10px;
+  --shadow: 0 12px 32px rgba(0, 0, 0, 0.65);
+  --transition: 0.25s ease;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Inter, Arial, sans-serif;
+  background: radial-gradient(circle at 50% 0%, #1d241b 0%, var(--bg-deep) 58%), var(--bg-deep);
+  color: var(--text-main);
+  line-height: 1.6;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+.tw-container {
+  width: min(1160px, 92%);
+  margin: 0 auto;
+}
+
+/* Header & Nav */
+.tw-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(13, 15, 13, 0.94);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+}
+.tw-nav-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1rem;
+  min-height: 58px;
+  padding: 0.6rem 0;
+  flex-wrap: nowrap;
+  white-space: nowrap;
+}
+.tw-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  text-decoration: none;
+  color: var(--accent-lime);
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.tw-brand-tag {
+  background: linear-gradient(135deg, var(--accent), var(--accent-strong));
+  color: #0d0f0d;
+  padding: 0.2rem 0.5rem;
+  border-radius: 6px;
+  font-size: 0.74rem;
+  font-weight: 900;
+}
+.tw-brand-name { font-size: 1.02rem; }
+
+.tw-nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.9rem;
+  flex: 1 1 auto;
+  flex-wrap: nowrap;
+  white-space: nowrap;
+  overflow-x: auto;
+  scrollbar-width: none;
+  min-width: 0;
+  padding: 0 0.5rem;
+}
+.tw-nav::-webkit-scrollbar { display: none; }
+.tw-nav a {
+  color: var(--text-muted);
+  text-decoration: none;
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: color var(--transition);
+}
+.tw-nav a:hover, .tw-nav a:focus-visible { color: var(--accent-lime); }
+
+.tw-status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: rgba(107, 125, 66, 0.16);
+  border: 1px solid var(--accent-strong);
+  color: var(--accent-lime);
+  padding: 0.28rem 0.72rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.tw-status-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent-lime);
+  box-shadow: 0 0 6px rgba(137, 158, 87, 0.65);
+}
+
+/* Hero */
+.tw-hero {
+  padding: 3.5rem 0 2.75rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  align-items: center;
+  gap: clamp(1.5rem, 3vw, 2.5rem);
+}
+.tw-hero-content {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+.tw-kicker {
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  color: var(--accent-lime);
+  text-transform: uppercase;
+  margin-bottom: 0.4rem;
+}
+.tw-hero h1 {
+  font-size: clamp(2rem, 4.2vw, 3.2rem);
+  font-weight: 900;
+  letter-spacing: 0.03em;
+  line-height: 1.12;
+  margin-bottom: 1rem;
+  max-width: 22ch;
+  text-transform: uppercase;
+  color: var(--text-main);
+}
+.tw-lead {
+  color: var(--text-muted);
+  max-width: 66ch;
+  font-size: 1.03rem;
+  margin-bottom: 1.5rem;
+}
+.tw-hero-actions {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+.tw-hero-media {
+  width: 100%;
+  max-width: 100%;
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid var(--border-bright);
+  background: var(--bg-surface);
+  box-shadow: var(--shadow);
+}
+.tw-hero-media img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
+/* Buttons */
+.tw-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  padding: 0.72rem 1.35rem;
+  border-radius: 6px;
+  font-size: 0.86rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  border: 1px solid transparent;
+  cursor: pointer;
+  text-decoration: none;
+  transition: transform 0.15s, background var(--transition), border-color var(--transition), color var(--transition);
+}
+.tw-btn:active { transform: scale(0.98); }
+.tw-btn-primary {
+  background: var(--accent);
+  color: #0d0f0d;
+  border-color: var(--accent);
+  box-shadow: 0 6px 18px rgba(107, 125, 66, 0.28);
+}
+.tw-btn-primary:hover { background: var(--accent-lime); border-color: var(--accent-lime); }
+.tw-btn-secondary {
+  background: transparent;
+  color: var(--text-main);
+  border-color: var(--border-bright);
+}
+.tw-btn-secondary:hover { background: var(--bg-card-hover); border-color: var(--accent-lime); color: var(--accent-lime); }
+.tw-btn-sm { padding: 0.45rem 0.85rem; font-size: 0.78rem; }
+
+/* Sections */
+.tw-section {
+  padding: 2.75rem 0;
+  border-top: 1px solid var(--border);
+}
+.tw-section-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.5rem;
+}
+.tw-section h2 {
+  font-size: clamp(1.5rem, 2.6vw, 2.1rem);
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--text-main);
+}
+
+.tw-summary-metrics { display: flex; gap: 0.65rem; flex-wrap: wrap; }
+.tw-metric {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  padding: 0.42rem 0.82rem;
+  border-radius: 8px;
+  font-size: 0.84rem;
+  color: var(--text-muted);
+}
+.tw-metric strong { color: var(--accent-lime); font-size: 0.98rem; margin-right: 0.25rem; }
+
+/* Filosofía Grid */
+.tw-philosophy-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.1rem;
+  margin-top: 1.5rem;
+}
+.tw-phil-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--accent);
+  border-radius: var(--radius);
+  padding: 1.25rem;
+}
+.tw-phil-card h3 {
+  font-size: 0.98rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--accent-lime);
+  margin-bottom: 0.45rem;
+}
+.tw-phil-card p { font-size: 0.9rem; color: var(--text-muted); }
+
+/* Meta strip */
+.tw-org-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 0.9rem;
+  margin-top: 1.25rem;
+}
+.tw-org-box {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.9rem 1.05rem;
+}
+.tw-org-label {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--text-dim);
+  font-weight: 700;
+  margin-bottom: 0.2rem;
+}
+.tw-org-val { font-size: 0.92rem; color: var(--text-main); font-weight: 600; }
+
+/* Modalidades */
+.tw-modalidades-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  gap: 1.2rem;
+}
+.tw-mod-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.35rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  box-shadow: var(--shadow);
+}
+.tw-mod-card.featured {
+  border-color: var(--accent);
+  background: linear-gradient(160deg, #1b2217 0%, #121512 100%);
+}
+.tw-mod-card.alert {
+  border-color: rgba(217, 160, 54, 0.45);
+  background: linear-gradient(160deg, rgba(64, 47, 16, 0.35) 0%, #121512 100%);
+}
+.tw-mod-list {
+  list-style: none;
+  display: grid;
+  gap: 0.45rem;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+.tw-mod-list li::before { content: "▸ "; color: var(--accent-lime); font-weight: 800; }
+
+/* Alert Banner */
+.tw-alert-box {
+  background: var(--warning-bg);
+  border: 1px solid rgba(217, 160, 54, 0.45);
+  border-left: 4px solid var(--warning);
+  border-radius: var(--radius);
+  padding: 1.1rem 1.25rem;
+  margin-bottom: 1.4rem;
+  font-size: 0.92rem;
+  color: #f6e7c1;
+}
+.tw-alert-box strong { color: var(--warning); }
+
+/* 15-Point Grid */
+.tw-plan-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+  gap: 1rem;
+}
+.tw-plan-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.15rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  transition: border-color var(--transition), transform 0.15s;
+}
+.tw-plan-card:hover { border-color: var(--accent); transform: translateY(-2px); }
+.tw-plan-num {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: var(--accent-lime);
+  letter-spacing: 0.08em;
+}
+.tw-plan-card h3 { font-size: 1.02rem; color: var(--text-main); }
+.tw-plan-card p { font-size: 0.88rem; color: var(--text-muted); }
+
+/* Filters & Inputs */
+.tw-filters {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 0.9rem;
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  padding: 1rem;
+  border-radius: var(--radius);
+  margin-bottom: 1.4rem;
+}
+.tw-filter-group { display: flex; flex-direction: column; gap: 0.35rem; }
+.tw-filter-group label {
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--text-dim);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+.tw-filter-group input,
+.tw-filter-group select,
+.tw-filter-group textarea {
+  background: var(--bg-deep);
+  color: var(--text-main);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 0.62rem 0.78rem;
+  font-size: 0.92rem;
+  font-family: inherit;
+  outline: none;
+}
+.tw-filter-group input:focus,
+.tw-filter-group select:focus,
+.tw-filter-group textarea:focus {
+  border-color: var(--accent-lime);
+  box-shadow: 0 0 0 2px rgba(137, 158, 87, 0.22);
+}
+
+/* Cards Grid */
+.tw-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 1.1rem;
+}
+.tw-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  box-shadow: var(--shadow);
+  transition: transform 0.18s, border-color var(--transition);
+}
+.tw-card:hover { transform: translateY(-2px); border-color: var(--accent); }
+.tw-card-top { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; }
+.tw-brand-label { font-size: 0.82rem; font-weight: 700; color: var(--accent-lime); }
+.tw-badge {
+  padding: 0.2rem 0.58rem;
+  border-radius: 999px;
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.tw-badge-unlocked { background: rgba(107, 125, 66, 0.18); color: var(--accent-lime); border: 1px solid var(--accent-strong); }
+.tw-badge-locked { background: rgba(217, 160, 54, 0.14); color: var(--warning); border: 1px solid rgba(217, 160, 54, 0.45); }
+.tw-badge-wallet { background: rgba(137, 158, 87, 0.2); color: var(--accent-lime); border: 1px solid var(--accent-lime); }
+
+.tw-card h3 { font-size: 1.06rem; color: var(--text-main); }
+.tw-card p { font-size: 0.88rem; color: var(--text-muted); flex: 1; }
+.tw-card-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.78rem;
+  color: var(--text-dim);
+  border-top: 1px solid var(--border);
+  padding-top: 0.65rem;
+}
+.tw-discount { font-size: 1.12rem; font-weight: 900; color: var(--accent-lime); }
+
+/* Agenda */
+.tw-agenda-list { display: grid; gap: 0.85rem; }
+.tw-agenda-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--accent-strong);
+  border-radius: var(--radius);
+  padding: 1rem 1.2rem;
+}
+.tw-agenda-item.done { border-left-color: var(--accent-lime); background: #1d241a; }
+.tw-agenda-time { font-weight: 800; color: var(--accent-lime); font-size: 0.94rem; min-width: 112px; }
+.tw-agenda-info { flex: 1; min-width: 220px; }
+.tw-agenda-info h3 { font-size: 1.01rem; margin-bottom: 0.15rem; }
+.tw-agenda-info p { font-size: 0.88rem; color: var(--text-muted); }
+
+/* Credential & Contact Form */
+.tw-credential-layout {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+  gap: 1.5rem;
+  align-items: start;
+}
+.tw-credential-card {
+  background: linear-gradient(145deg, #181e16 0%, #0d0f0d 100%);
+  border: 1.5px solid var(--border-bright);
+  border-radius: 16px;
+  padding: 1.5rem;
+  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.72), inset 0 1px 0 rgba(137, 158, 87, 0.22);
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+.tw-cred-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 0.75rem;
+}
+.tw-cred-org { font-size: 0.74rem; font-weight: 800; letter-spacing: 0.1em; color: var(--text-muted); }
+.tw-cred-body { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.9rem; }
+.tw-cred-label { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.08em; color: var(--text-dim); text-transform: uppercase; }
+.tw-cred-value { font-size: 0.96rem; font-weight: 700; color: var(--text-main); }
+.tw-cred-code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 1rem; font-weight: 800; color: var(--accent-lime); }
+
+.tw-codes-strip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  background: #f5f5f0;
+  padding: 0.85rem;
+  border-radius: 10px;
+  color: #0d0f0d;
+}
+.tw-qr-box svg { width: 84px; height: 84px; display: block; }
+.tw-barcode-box { flex: 1; text-align: center; }
+.tw-barcode-box svg { width: 100%; max-width: 220px; height: 60px; display: block; margin: 0 auto; }
+.tw-barcode-label { font-family: ui-monospace, monospace; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.12em; margin-top: 0.25rem; color: #0d0f0d; }
+.tw-cred-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  font-size: 0.78rem;
+  color: var(--text-dim);
+  border-top: 1px solid var(--border);
+  padding-top: 0.7rem;
+}
+
+.tw-cred-form {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.tw-cred-form h3 { font-size: 1.1rem; color: var(--text-main); text-transform: uppercase; letter-spacing: 0.04em; }
+.tw-cred-actions { display: flex; flex-wrap: wrap; gap: 0.65rem; }
+.tw-feedback { font-size: 0.88rem; color: var(--accent-lime); min-height: 1.2em; }
+.tw-hidden { display: none; }
+
+/* Galería operativa */
+.tw-media-showcase {
+  margin: 1.5rem 0 2rem;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--border-bright);
+  background: var(--bg-surface);
+  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.55);
+}
+.tw-media-showcase img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 440px;
+  object-fit: cover;
+  object-position: center;
+  filter: contrast(1.06) brightness(0.9) saturate(0.95);
+}
+.tw-media-caption {
+  padding: 0.75rem 1rem;
+  font-size: 0.85rem;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+  border-top: 1px solid var(--border);
+  background: linear-gradient(180deg, rgba(21, 25, 21, 0.96), rgba(13, 15, 13, 0.98));
+}
+.tw-media-caption strong { color: var(--text-main); }
+
+.tw-footer {
+  padding: 2rem 0 3rem;
+  border-top: 1px solid var(--border);
+  text-align: center;
+  font-size: 0.84rem;
+  color: var(--text-dim);
+}
+.tw-footer p + p { margin-top: 0.35rem; opacity: 0.85; }
+
+@media (max-width: 900px) {
+  .tw-nav-wrap { flex-wrap: wrap; gap: 0.55rem 0.75rem; padding: 0.6rem 0; white-space: normal; }
+  .tw-brand { order: 1; }
+  .tw-status-pill { order: 2; padding: 0.24rem 0.62rem; font-size: 0.72rem; }
+  .tw-nav {
+    order: 3;
+    flex: 1 0 100%;
+    width: 100%;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 0.45rem 0.85rem;
+    padding: 0.45rem 0 0.1rem;
+    border-top: 1px solid var(--border);
+    overflow-x: visible;
+    white-space: normal;
+  }
+  .tw-nav a { font-size: 0.8rem; padding: 0.15rem 0; }
+}
+@media (max-width: 820px) {
+  .tw-hero { grid-template-columns: 1fr; text-align: center; }
+  .tw-hero-content, .tw-hero-actions { align-items: center; justify-content: center; }
+}
+</style>
+</head>
+<body>
+<header class="tw-header">
+  <div class="tw-container tw-nav-wrap">
+    <a class="tw-brand" href="#inicio">
+      <span class="tw-brand-tag">ECO</span>
+      <span class="tw-brand-name">Tactical Wild Chile</span>
+    </a>
+    <nav class="tw-nav" aria-label="Navegación principal">
+      <a href="#filosofia">Filosofía</a>
+      <a href="#modalidades">Expediciones</a>
+      <a href="#plan-15">Plan 15</a>
+      <a href="#programa-intensivo">Intensivo</a>
+      <a href="#poligono-legal">Polígono</a>
+      <a href="#beneficios">Beneficios</a>
+      <a href="#agenda-basecamp">Agenda</a>
+      <a href="#credencial">Credencial</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <div class="tw-status-pill" id="walletStatusBadge">
+      <span class="tw-status-dot"></span>
+      <span id="walletStatusText">0 beneficios activos</span>
+    </div>
+  </div>
+</header>
+
+<main id="inicio">
+  <!-- Hero -->
+  <section class="tw-hero tw-container">
+    <div class="tw-hero-content">
+      <p class="tw-kicker">ECO TACTICAL WILD CHILE // EXPEDICIONES &amp; FILOSOFÍA SALVAJE</p>
+      <h1>Expediciones Guiadas y Criterio de Terreno en Chile</h1>
+      <p class="tw-lead">
+        Conexión auténtica con la naturaleza extrema de Chile. Expediciones guiadas por cohortes, desafíos corporativos,
+        acondicionamiento táctico intensivo y módulo opcional certificado de polígono bajo Ley N° 17.798.
+      </p>
+      <div class="tw-hero-actions">
+        <a class="tw-btn tw-btn-primary" href="#modalidades">Ver Expediciones →</a>
+        <a class="tw-btn tw-btn-secondary" href="#contacto">Contactar</a>
+        <a class="tw-btn tw-btn-secondary" href="#credencial">Credencial Digital</a>
+      </div>
+    </div>
+    <div class="tw-hero-media">
+      <img src="portada.jpg" alt="Eco Tactical Wild — Operación en terreno en Santiago, Chile" loading="eager" />
+    </div>
+  </section>
+
+  <!-- Filosofía y Misión -->
+  <section id="filosofia" class="tw-section tw-container" aria-labelledby="filosofia-title">
+    <div class="tw-section-head">
+      <div>
+        <p class="tw-kicker">FILOSOFÍA SALVAJE // PROMLANDCHILE S.P.A.</p>
+        <h2 id="filosofia-title">Filosofía y Misión</h2>
+      </div>
+    </div>
+    <p class="tw-lead">
+      En <strong>Eco Tactical Wild Chile</strong> entendemos el terreno como un espacio de aprendizaje real, respeto
+      ambiental y fortaleza colectiva. No improvisamos ni vendemos equipamiento: guiamos expediciones y experiencias
+      de campo seguras, trazables y conscientes.
+    </p>
+    <div class="tw-philosophy-grid">
+      <article class="tw-phil-card">
+        <h3>01. Criterio de Terreno</h3>
+        <p>Cada expedición se planifica con reconocimiento previo, control por células y protocolos de seguridad adaptados al clima y relieve de Chile.</p>
+      </article>
+      <article class="tw-phil-card">
+        <h3>02. Mínimo Impacto (Eco)</h3>
+        <p>Promovemos el respeto absoluto por los ecosistemas urbanos y cordilleranos: técnicas limpias, manejo responsable del fuego y cero rastro.</p>
+      </article>
+      <article class="tw-phil-card">
+        <h3>03. Cohesión Real</h3>
+        <p>El desafío compartido fortalece el liderazgo, la comunicación bajo presión y la confianza entre personas, cohortes y equipos corporativos.</p>
+      </article>
+    </div>
+    <div class="tw-org-grid">
+      <div class="tw-org-box">
+        <div class="tw-org-label">Organización</div>
+        <div class="tw-org-val">Promlandchile S.P.A.</div>
+      </div>
+      <div class="tw-org-box">
+        <div class="tw-org-label">Productor General / CEO</div>
+        <div class="tw-org-val">Patricio Agustín Garcés Bagnara</div>
+      </div>
+      <div class="tw-org-box">
+        <div class="tw-org-label">Ubicación</div>
+        <div class="tw-org-val">Santiago, Región Metropolitana, Chile</div>
+      </div>
+      <div class="tw-org-box">
+        <div class="tw-org-label">Contacto</div>
+        <div class="tw-org-val">+56 9 2808 7827 · promlandchile@gmail.com</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modalidades y Expediciones -->
+  <section id="modalidades" class="tw-section tw-container" aria-labelledby="modalidades-title">
+    <div class="tw-section-head">
+      <div>
+        <p class="tw-kicker">ESQUEMAS OPERATIVOS // B2B &amp; COHORTES</p>
+        <h2 id="modalidades-title">Expediciones y Estadías Corporativas</h2>
+      </div>
+    </div>
+    <figure class="tw-media-showcase">
+      <img src="equipo.jpg" alt="Eco Tactical Wild — Trabajo en equipo y cohesión operativa en terreno" loading="lazy" />
+      <figcaption class="tw-media-caption"><strong>Equipo en Terreno:</strong> Dinámicas de liderazgo, comunicación y cohesión para cohortes corporativas y equipos.</figcaption>
+    </figure>
+    <div class="tw-modalidades-grid">
+      <article class="tw-mod-card">
+        <span class="tw-badge tw-badge-unlocked">Estándar Mismo Día</span>
+        <h3>Operación Regular sin Pernoctación</h3>
+        <p style="color: var(--text-muted); font-size: 0.92rem;">Jornadas urbanas y en terreno en Santiago y la Región Metropolitana que concluyen el mismo día con retorno al hogar.</p>
+        <ul class="tw-mod-list">
+          <li>Base Camp operativo (encuentro, logística, hidratación y cierre).</li>
+          <li>Misión Nocturna Urbana (3–4 h, 20–40 personas en células de 10–12).</li>
+          <li>Operación Fin de Semana por Cohortes (20–30 participantes).</li>
+          <li>Desafío Corporativo Express (15 a 60+ personas en escuadras de 6–10).</li>
+        </ul>
+      </article>
+      <article class="tw-mod-card featured">
+        <span class="tw-badge tw-badge-wallet">Extendido B2B Con Pernocta</span>
+        <h3>Estadías Corporativas y Fines de Semana</h3>
+        <p style="color: var(--text-muted); font-size: 0.92rem;">Programa para gerencias, jefaturas y equipos de empresa con jornadas extendidas y pernocta.</p>
+        <ul class="tw-mod-list">
+          <li>Campamento equipado en terreno o alojamiento y alimentación completa.</li>
+          <li>Dinámicas de liderazgo, cohesión de equipos y bienestar organizacional.</li>
+          <li>Planificación y cotización a medida según tamaño y objetivos B2B.</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- Plan Operativo de 15 Puntos -->
+  <section id="plan-15" class="tw-section tw-container" aria-labelledby="plan15-title">
+    <div class="tw-section-head">
+      <div>
+        <p class="tw-kicker">ARQUITECTURA MAESTRA // DICIEMBRE 2026</p>
+        <h2 id="plan15-title">Plan Operativo de 15 Puntos</h2>
+      </div>
+      <div class="tw-filter-group" style="min-width: 240px;">
+        <label for="searchPlan15">Filtrar puntos</label>
+        <input type="search" id="searchPlan15" placeholder="Buscar seguridad, equipo, roles..." />
+      </div>
+    </div>
+    <div id="plan15Grid" class="tw-plan-grid"></div>
+  </section>
+
+  <!-- Programa Intensivo Militarizado -->
+  <section id="programa-intensivo" class="tw-section tw-container" aria-labelledby="intensivo-title">
+    <div class="tw-section-head">
+      <div>
+        <p class="tw-kicker">MÓDULO DEDICADO // ALTA INTENSIDAD Y DISCIPLINA</p>
+        <h2 id="intensivo-title">Programa Intensivo de Entrenamiento Táctico</h2>
+      </div>
+      <span class="tw-badge tw-badge-wallet">Supervisión Certificada</span>
+    </div>
+    <p class="tw-lead">
+      Módulo opcional estructurado de acondicionamiento físico y táctico de alta intensidad orientado a preparación operativa,
+      resiliencia situacional y ejecución disciplinada en equipo bajo estricta seguridad.
+    </p>
+    <div class="tw-modalidades-grid">
+      <article class="tw-mod-card">
+        <h3>1. Acondicionamiento Físico de Alta Intensidad</h3>
+        <ul class="tw-mod-list">
+          <li>Circuitos tácticos funcionales: calistenia, transporte con carga y sprints cortos.</li>
+          <li>Calentamiento dinámico obligatorio, control de esfuerzo, hidratación y vuelta a la calma.</li>
+        </ul>
+      </article>
+      <article class="tw-mod-card">
+        <h3>2. Defensa Personal y Krav Maga</h3>
+        <ul class="tw-mod-list">
+          <li>Conciencia situacional y desescalada temprana priorizando evasión y desenganche rápido.</li>
+          <li>Fundamentos de Krav Maga basados en reflejos naturales y salida segura bajo supervisión.</li>
+        </ul>
+      </article>
+      <article class="tw-mod-card">
+        <h3>3. Pistas de Obstáculos y Terreno</h3>
+        <ul class="tw-mod-list">
+          <li>Circuitos urbanos y naturales autorizados: equilibrio, arrastre bajo, agilidad y relevos.</li>
+          <li>Adaptación nocturna con linternas frontales para coordinación y comunicación clara.</li>
+        </ul>
+      </article>
+      <article class="tw-mod-card featured">
+        <h3>4. Seguridad, Escalamiento y Credencial</h3>
+        <ul class="tw-mod-list">
+          <li>Personal certificado junto al Oficial de Seguridad y Primeros Auxilios.</li>
+          <li>Evaluación previa de aptitud física para niveles básico, intermedio y avanzado.</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- Módulo Legal de Polígono en Chile -->
+  <section id="poligono-legal" class="tw-section tw-container" aria-labelledby="poligono-title">
+    <div class="tw-section-head">
+      <div>
+        <p class="tw-kicker">MÓDULO OPCIONAL INDEPENDIENTE // CHILE</p>
+        <h2 id="poligono-title">Instrucción Táctica y Polígono Certificado (Ley N° 17.798)</h2>
+      </div>
+      <span class="tw-badge tw-badge-locked">DGMN / AF Carabineros</span>
+    </div>
+    <figure class="tw-media-showcase">
+      <img src="poligono.jpg" alt="Eco Tactical Wild — Instrucción en polígono certificado bajo Ley N° 17.798" loading="lazy" />
+      <figcaption class="tw-media-caption"><strong>Polígono Certificado:</strong> Instrucción táctica opcional en polígono independiente bajo supervisión directa (Ley N° 17.798).</figcaption>
+    </figure>
+    <div class="tw-alert-box">
+      <strong>Separación estricta de seguridad:</strong> Este módulo se realiza <strong>exclusivamente</strong> en
+      polígonos de tiro inscritos y vigentes ante la <strong>DGMN</strong> con instructores acreditados.
+      Está totalmente separado de las expediciones en parques públicos y Base Camp.
+    </div>
+  </section>
+
+  <!-- Beneficios y Marcas Aliadas -->
+  <section id="beneficios" class="tw-section tw-container" aria-labelledby="beneficios-title">
+    <div class="tw-section-head">
+      <div>
+        <p class="tw-kicker">RED DE ALIANZAS // CANJE &amp; DESBLOQUEO</p>
+        <h2 id="beneficios-title">Beneficios y Marcas Aliadas</h2>
+      </div>
+      <div class="tw-summary-metrics">
+        <span class="tw-metric"><strong id="metricTotal">0</strong> ofertas</span>
+        <span class="tw-metric"><strong id="metricUnlocked">0</strong> desbloqueadas</span>
+        <span class="tw-metric"><strong id="metricSaved">0</strong> en billetera</span>
+      </div>
+    </div>
+    <div class="tw-filters" role="region" aria-label="Filtros de beneficios">
+      <div class="tw-filter-group">
+        <label for="searchBeneficio">Buscar</label>
+        <input type="search" id="searchBeneficio" placeholder="Marca, equipo o categoría..." />
+      </div>
+      <div class="tw-filter-group">
+        <label for="filterCategoria">Categoría</label>
+        <select id="filterCategoria"><option value="todas">Todas</option></select>
+      </div>
+      <div class="tw-filter-group">
+        <label for="filterEstado">Estado</label>
+        <select id="filterEstado">
+          <option value="todos">Todos</option>
+          <option value="desbloqueado">Desbloqueados</option>
+          <option value="bloqueado">Bloqueados</option>
+          <option value="billetera">En billetera</option>
+        </select>
+      </div>
+    </div>
+    <div id="beneficiosGrid" class="tw-grid" aria-live="polite"></div>
+  </section>
+
+  <!-- Agenda Base Camp -->
+  <section id="agenda-basecamp" class="tw-section tw-container" aria-labelledby="agenda-title">
+    <div class="tw-section-head">
+      <div>
+        <p class="tw-kicker">BASE CAMP // OPERACIÓN REGULAR &amp; ESTADÍAS CON PERNOCTA</p>
+        <h2 id="agenda-title">Agenda Base Camp</h2>
+      </div>
+      <button type="button" class="tw-btn tw-btn-secondary" id="btnSimulateEval">Simular evaluación completada</button>
+    </div>
+    <figure class="tw-media-showcase">
+      <img src="fogata.png" alt="Eco Tactical Wild — Base Camp nocturno y fogata controlada en estadías con pernocta" loading="lazy" />
+      <figcaption class="tw-media-caption"><strong>Base Camp &amp; Pernocta:</strong> Cierre nocturno junto a fogata controlada, debriefing y descanso en entorno natural.</figcaption>
+    </figure>
+    <div id="agendaList" class="tw-agenda-list"></div>
+  </section>
+
+  <!-- Credencial Digital -->
+  <section id="credencial" class="tw-section tw-container" aria-labelledby="credencial-title">
+    <div class="tw-section-head">
+      <div>
+        <p class="tw-kicker">TRAZABILIDAD POR COHORTE</p>
+        <h2 id="credencial-title">Credencial Digital</h2>
+      </div>
+    </div>
+    <div class="tw-credential-layout">
+      <div class="tw-credential-card" id="credentialCard">
+        <div class="tw-cred-top">
+          <span class="tw-cred-org">PROMLANDCHILE // ECO TACTICAL WILD</span>
+          <span class="tw-badge tw-badge-unlocked" id="credTierBadge">NIVEL BASE</span>
+        </div>
+        <div class="tw-cred-body">
+          <div>
+            <p class="tw-cred-label">OPERADOR</p>
+            <p class="tw-cred-value" id="credNombre">Participante Invitado</p>
+          </div>
+          <div>
+            <p class="tw-cred-label">COHORTE / MÓDULO</p>
+            <p class="tw-cred-value" id="credCohorte">Promoción Alfa</p>
+          </div>
+          <div>
+            <p class="tw-cred-label">CÓDIGO ÚNICO</p>
+            <p class="tw-cred-code" id="credCodigo">ETW-ALFA-0000</p>
+          </div>
+          <div>
+            <p class="tw-cred-label">PROGRESO</p>
+            <p class="tw-cred-value" id="credProgreso">0 check-ins · 0 beneficios</p>
+          </div>
+        </div>
+        <div class="tw-codes-strip" aria-label="Códigos escaneables de la credencial">
+          <div class="tw-qr-box" id="qrContainer" title="Código QR escaneable"></div>
+          <div class="tw-barcode-box">
+            <div id="barcodeContainer" title="Código de barras escaneable"></div>
+            <div class="tw-barcode-label" id="barcodeText">ETW-ALFA-0000</div>
+          </div>
+        </div>
+        <div class="tw-cred-footer">
+          <span id="credTimestamp">Actualizado: --</span>
+          <span>https://tacticalwild.com/</span>
+        </div>
+      </div>
+
+      <form class="tw-cred-form" id="credentialForm">
+        <h3>Actualizar datos de participante</h3>
+        <div class="tw-filter-group">
+          <label for="inputNombre">Nombre completo</label>
+          <input type="text" id="inputNombre" placeholder="Ej: Patricio Garcés" required />
+        </div>
+        <div class="tw-filter-group">
+          <label for="inputCohorte">Cohorte / Modalidad</label>
+          <select id="inputCohorte">
+            <option value="Promoción Alfa">Promoción Alfa</option>
+            <option value="Promoción Bravo">Promoción Bravo</option>
+            <option value="Misión Nocturna Urbana">Misión Nocturna Urbana</option>
+            <option value="Desafío Corporativo">Desafío Corporativo</option>
+            <option value="Estadía Corporativa (Con Pernocta)">Estadía Corporativa (Con Pernocta)</option>
+            <option value="Programa Intensivo Táctico">Programa Intensivo Táctico</option>
+            <option value="Módulo Polígono Certificado (DGMN)">Módulo Polígono Certificado (DGMN)</option>
+          </select>
+        </div>
+        <div class="tw-cred-actions">
+          <button type="submit" class="tw-btn tw-btn-primary">Guardar y regenerar código</button>
+          <button type="button" class="tw-btn tw-btn-secondary" id="btnCopyCred">Copiar código</button>
+          <button type="button" class="tw-btn tw-btn-secondary" id="btnDownloadJson">Descargar JSON</button>
+          <button type="button" class="tw-btn tw-btn-secondary" id="btnDownloadTxt">Descargar TXT</button>
+        </div>
+        <p class="tw-feedback" id="credFeedback" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Contacto y Reservas (Netlify Forms) -->
+  <section id="contacto" class="tw-section tw-container" aria-labelledby="contacto-title">
+    <div class="tw-section-head">
+      <div>
+        <p class="tw-kicker">SOLICITUD DE EXPEDICIÓN // CONTACTO DIRECTO</p>
+        <h2 id="contacto-title">Contacto y Reservas</h2>
+      </div>
+    </div>
+    <form class="tw-cred-form" id="contactForm" name="contacto-reservas" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+      <input type="hidden" name="form-name" value="contacto-reservas" />
+      <p class="tw-hidden"><label>No llenar: <input name="bot-field" /></label></p>
+      <div class="tw-filters" style="margin-bottom:0; padding:0; border:none; background:transparent;">
+        <div class="tw-filter-group">
+          <label for="cNombre">Nombre</label>
+          <input type="text" id="cNombre" name="nombre" placeholder="Tu nombre o empresa" required />
+        </div>
+        <div class="tw-filter-group">
+          <label for="cEmail">Correo electrónico</label>
+          <input type="email" id="cEmail" name="email" placeholder="nombre@ejemplo.cl" required />
+        </div>
+        <div class="tw-filter-group">
+          <label for="cModalidad">Modalidad de interés</label>
+          <select id="cModalidad" name="modalidad">
+            <option value="Misión Nocturna Urbana">Misión Nocturna Urbana</option>
+            <option value="Operación Fin de Semana por Cohortes">Operación Fin de Semana por Cohortes</option>
+            <option value="Desafío Corporativo / B2B">Desafío Corporativo / B2B</option>
+            <option value="Estadía Corporativa con Pernocta">Estadía Corporativa con Pernocta</option>
+            <option value="Programa Intensivo Táctico">Programa Intensivo Táctico</option>
+          </select>
+        </div>
+      </div>
+      <div class="tw-filter-group">
+        <label for="cMensaje">Mensaje</label>
+        <textarea id="cMensaje" name="mensaje" rows="4" placeholder="Cuéntanos qué necesitas, tu experiencia y motivación..." required></textarea>
+      </div>
+      <div class="tw-cred-actions">
+        <button type="submit" class="tw-btn tw-btn-primary">Enviar solicitud →</button>
+      </div>
+      <p class="tw-feedback" id="contactFeedback" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+</main>
+
+<footer class="tw-footer tw-container">
+  <p>ECO TACTICAL WILD CHILE — Promlandchile S.P.A. | Santiago, Región Metropolitana, Chile</p>
+  <p>Propiedad intelectual exclusiva y confidencial · Contacto: +56 9 2808 7827 · promlandchile@gmail.com</p>
+</footer>
+
+<script>
+const plan15Data = [
+  { num: "01", titulo: "Propuesta de Valor y Modelo de Canje", desc: "Alianzas de equipamiento con marcas outdoor/tácticas mediante prueba real en ruta, tracción digital medible (QR y cupones) y material audiovisual por cohorte." },
+  { num: "02", titulo: "Formatos Principales en Terreno", desc: "Misión Nocturna Urbana (3–4 h), Operación Fin de Semana por Cohortes (20–30 cupos) y Desafío Corporativo / Teambuilding Express." },
+  { num: "03", titulo: "Modalidades Operativas", desc: "Operación estándar mismo día (sin pernoctación) y Estadías Corporativas B2B extendidas con alojamiento/campamento y alimentación." },
+  { num: "04", titulo: "Dimensionamiento y Células", desc: "Misión Nocturna: 20–40 personas en células de 10–12. Cohortes: 20–30. Corporativo: 15–60+ en escuadras rotativas de 6–10 integrantes." },
+  { num: "05", titulo: "Roles y Cadena de Mando", desc: "Productor General/CEO, Jefe de Terreno, Guías/Líderes de Célula (1:10–12), Oficial de Seguridad/Primeros Auxilios y Encargado de Base Camp y Audiovisual." },
+  { num: "06", titulo: "Selección de Recintos y Logística", desc: "Parquemet, Parque Bicentenario, Parque Araucano, parques comunales y recintos privados B2B sujetos a permisos, factibilidad y clima." },
+  { num: "07", titulo: "Arquitectura de Base Camp y Agenda", desc: "Punto central de acreditación, logística e hidratación: 08:30 check-in, Estaciones 1–3 y cierre 16:00–17:00." },
+  { num: "08", titulo: "Seguridad y Emergencias", desc: "Briefing obligatorio previo, oficial de seguridad con kit de trauma, control por células y protocolos de evacuación." },
+  { num: "09", titulo: "Seguridad contra Incendios y Estándar Eco", desc: "Selección de sitios de bajo impacto y cocinillas de combustión limpia según normativa local." },
+  { num: "10", titulo: "Salud, Prevención de Lesiones e Hidratación", desc: "Integración por nivel físico (básico/intermedio/avanzado), pausas de hidratación y vendaje preventivo." },
+  { num: "11", titulo: "Kits de Equipo e Indumentaria", desc: "Comunicaciones, navegación, hidratación/cocción, iluminación/energía, botiquín, refugio (pernocta) y equipo EDC." },
+  { num: "12", titulo: "Credencial Digital y Trazabilidad", desc: "Código único (ETW-XXXX-0000), QR y código de barras escaneables, niveles Base → Táctico → Elite y exportación JSON/TXT." },
+  { num: "13", titulo: "Beneficios y Desbloqueo Gamificado", desc: "Descuentos del 10% al 25% de marcas aliadas guardables en billetera digital al completar check-in y estaciones." },
+  { num: "14", titulo: "Guía de Campo y Estándares Instruccionales", desc: "Instrucción progresiva práctica en primeros auxilios, fuego seguro, brújula, lectura de terreno y radio de emergencia." },
+  { num: "15", titulo: "Propiedad Intelectual, Confidencialidad y Reportes", desc: "Metodología exclusiva de Promlandchile S.P.A.; informes post-evento con métricas QR y material audiovisual." }
+];
+
+const beneficiosData = [
+  { id: "ben-1", marca: "Exped Chile", titulo: "MegaMat & Descanso Táctico", categoria: "Refugio y Camping", descuento: "20% DCTO", desc: "Descuento exclusivo en colchonetas y sacos de campaña para participantes acreditados.", unlocked: true, saved: false, req: "Check-in inicial" },
+  { id: "ben-2", marca: "MSR Gear", titulo: "Sistemas de Cocción y Agua", categoria: "Hidratación y Fuego", descuento: "15% DCTO", desc: "Válido en filtros portátiles, cocinillas WindPro y kits de purificación de terreno.", unlocked: true, saved: false, req: "Check-in inicial" },
+  { id: "ben-3", marca: "Adventure Medical", titulo: "Botiquín Mountain Series", categoria: "Primeros Auxilios", descuento: "25% DCTO", desc: "Descuento en insumos de trauma, vendajes tácticos y mantas térmicas de emergencia.", unlocked: false, saved: false, req: "Completar Estación Primeros Auxilios" },
+  { id: "ben-4", marca: "MPOWERD Luci", titulo: "Iluminación Solar Táctica", categoria: "Iluminación y Energía", descuento: "18% DCTO", desc: "Lámparas inflables solares y baterías de respaldo con garantía de operación en campo.", unlocked: false, saved: false, req: "Completar Evaluación Base Camp" },
+  { id: "ben-5", marca: "Solo Stove", titulo: "Estufas de Campamento Eco", categoria: "Hidratación y Fuego", descuento: "10% DCTO", desc: "Beneficio en fogones portátiles de combustión limpia y bajo impacto ambiental.", unlocked: true, saved: false, req: "Check-in inicial" },
+  { id: "ben-6", marca: "Eco Tactical Pro", titulo: "Mochila y Kit EDC de Campo", categoria: "Equipamiento EDC", descuento: "22% DCTO", desc: "Acceso preferente a reposición de equipo, linternas frontales y brújulas tácticas.", unlocked: false, saved: false, req: "Completar 3 bloques de Agenda" }
+];
+
+const agendaData = [
+  { id: "ag-1", hora: "08:30 - 09:15", titulo: "Acreditación y Check-in Base Camp", desc: "Validación de credencial digital, entrega de parche y briefing de seguridad.", done: false },
+  { id: "ag-2", hora: "09:30 - 11:00", titulo: "Estación 1: Primeros Auxilios y Evacuación", desc: "Protocolos de respuesta en terreno, manejo de lesiones y control de emergencia.", done: false },
+  { id: "ag-3", hora: "11:15 - 12:45", titulo: "Estación 2: Fuego Seguro y Refugio Eco", desc: "Técnicas de bajo impacto ambiental y selección de punto de campamento.", done: false },
+  { id: "ag-4", hora: "14:00 - 15:30", titulo: "Estación 3: Navegación y Comunicaciones", desc: "Orientación con brújula, lectura de terreno y enlace de emergencia.", done: false },
+  { id: "ag-5", hora: "16:00 - 17:00", titulo: "Evaluación Final y Cierre de Cohorte", desc: "Verificación de logros, desbloqueo de beneficios y entrega de certificado.", done: false }
+];
+
+let state = {
+  nombre: "Participante Invitado",
+  cohorte: "Promoción Alfa",
+  codigo: "ETW-ALFA-0000",
+  updatedAt: new Date().toLocaleString("es-CL")
+};
+
+const $ = (id) => document.getElementById(id);
+
+function renderPlan15() {
+  const q = ($("searchPlan15").value || "").trim().toLowerCase();
+  const filtered = plan15Data.filter(p => !q || (p.num + " " + p.titulo + " " + p.desc).toLowerCase().includes(q));
+  $("plan15Grid").innerHTML = filtered.length ? filtered.map(p =>
+    '<article class="tw-plan-card"><span class="tw-plan-num">PUNTO ' + p.num + ' / 15</span><h3>' + p.titulo + '</h3><p>' + p.desc + '</p></article>'
+  ).join("") : '<p style="color:var(--text-muted)">No hay puntos que coincidan con tu búsqueda.</p>';
+}
+
+function hashString(str) {
+  let h = 2166136261;
+  for (let i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 16777619); }
+  return Math.abs(h);
+}
+
+function generateCode(nombre, cohorte) {
+  const upper = cohorte.toUpperCase();
+  const prefix = upper.includes("POLÍGONO") || upper.includes("DGMN") ? "DGMN"
+    : upper.includes("INTENSIVO") ? "INT"
+    : upper.includes("PERNOCTA") ? "ECP"
+    : upper.includes("BRAVO") ? "BRV"
+    : upper.includes("NOCTURNA") ? "NOC"
+    : upper.includes("CORPORATIVO") ? "COR"
+    : "ALFA";
+  return "ETW-" + prefix + "-" + String(hashString(nombre + "|" + cohorte) % 10000).padStart(4, "0");
+}
+
+function renderQR(seedText) {
+  const size = 21, seed = hashString(seedText);
+  let rects = "";
+  const drawFinder = (ox, oy) => {
+    for (let r = 0; r < 7; r++) for (let c = 0; c < 7; c++) {
+      if (r === 0 || r === 6 || c === 0 || c === 6 || (r >= 2 && r <= 4 && c >= 2 && c <= 4))
+        rects += '<rect x="' + (ox + c) + '" y="' + (oy + r) + '" width="1" height="1" fill="#0d0f0d"/>';
+    }
+  };
+  drawFinder(0, 0); drawFinder(size - 7, 0); drawFinder(0, size - 7);
+  for (let r = 0; r < size; r++) for (let c = 0; c < size; c++) {
+    if ((r < 8 && c < 8) || (r < 8 && c >= size - 8) || (r >= size - 8 && c < 8)) continue;
+    if (((seed ^ (r * 73856093) ^ (c * 19349663)) & 255) % 2 === 0)
+      rects += '<rect x="' + c + '" y="' + r + '" width="1" height="1" fill="#0d0f0d"/>';
+  }
+  return '<svg viewBox="0 0 ' + size + ' ' + size + '" role="img" aria-label="Código QR">' + rects + '</svg>';
+}
+
+function renderBarcode(code) {
+  let bars = "", x = 2;
+  for (let i = 0; i < code.length; i++) {
+    const v = code.charCodeAt(i), w1 = (v % 3) + 1, w2 = ((v >> 2) % 2) + 1;
+    bars += '<rect x="' + x + '" y="0" width="' + w1 + '" height="48" fill="#0d0f0d"/>'; x += w1 + w2 + 1;
+    bars += '<rect x="' + x + '" y="0" width="' + w2 + '" height="48" fill="#0d0f0d"/>'; x += w2 + 2;
+  }
+  return '<svg viewBox="0 0 ' + Math.max(x + 2, 120) + ' 48" preserveAspectRatio="none" role="img" aria-label="Código de barras">' + bars + '</svg>';
+}
+
+function populateCategories() {
+  const sel = $("filterCategoria");
+  [...new Set(beneficiosData.map(b => b.categoria))].forEach(c => {
+    const opt = document.createElement("option"); opt.value = c; opt.textContent = c; sel.appendChild(opt);
+  });
+}
+
+function updateMetrics() {
+  const total = beneficiosData.length;
+  const unlocked = beneficiosData.filter(b => b.unlocked).length;
+  const saved = beneficiosData.filter(b => b.saved).length;
+  const checkins = agendaData.filter(a => a.done).length;
+  $("metricTotal").textContent = total;
+  $("metricUnlocked").textContent = unlocked;
+  $("metricSaved").textContent = saved;
+  $("walletStatusText").textContent = saved + " beneficios activos";
+  $("credProgreso").textContent = checkins + " check-ins · " + saved + " beneficios";
+  $("credTierBadge").textContent = checkins >= 4 ? "NIVEL ELITE" : checkins >= 2 ? "NIVEL TÁCTICO" : "NIVEL BASE";
+}
+
+function renderBeneficios() {
+  const q = $("searchBeneficio").value.trim().toLowerCase();
+  const cat = $("filterCategoria").value;
+  const est = $("filterEstado").value;
+  const grid = $("beneficiosGrid");
+  const filtered = beneficiosData.filter(b => {
+    const matchQ = !q || (b.marca + " " + b.titulo + " " + b.categoria + " " + b.desc).toLowerCase().includes(q);
+    const matchCat = cat === "todas" || b.categoria === cat;
+    const matchEst = est === "todos" || (est === "desbloqueado" && b.unlocked) || (est === "bloqueado" && !b.unlocked) || (est === "billetera" && b.saved);
+    return matchQ && matchCat && matchEst;
+  });
+  grid.innerHTML = filtered.length ? filtered.map(b => {
+    const badgeClass = b.saved ? "tw-badge-wallet" : b.unlocked ? "tw-badge-unlocked" : "tw-badge-locked";
+    const badgeText = b.saved ? "En billetera" : b.unlocked ? "Desbloqueado" : "Bloqueado";
+    const btnLabel = !b.unlocked ? "Desbloquear" : b.saved ? "Quitar de billetera" : "Guardar en billetera";
+    const btnClass = b.saved ? "tw-btn-secondary" : "tw-btn-primary";
+    return '<article class="tw-card"><div class="tw-card-top"><span class="tw-brand-label">' + b.marca + '</span><span class="tw-badge ' + badgeClass + '">' + badgeText + '</span></div><h3>' + b.titulo + '</h3><p>' + b.desc + '</p><div class="tw-card-top"><span class="tw-discount">' + b.descuento + '</span><button type="button" class="tw-btn ' + btnClass + ' tw-btn-sm" data-id="' + b.id + '">' + btnLabel + '</button></div><div class="tw-card-meta"><span>' + b.categoria + '</span><span>Req: ' + b.req + '</span></div></article>';
+  }).join("") : '<p style="color:var(--text-muted)">No hay beneficios que coincidan con los filtros.</p>';
+  grid.querySelectorAll("button[data-id]").forEach(btn => btn.addEventListener("click", () => {
+    const item = beneficiosData.find(b => b.id === btn.dataset.id);
+    if (!item) return;
+    if (!item.unlocked) item.unlocked = true; else item.saved = !item.saved;
+    renderBeneficios(); updateMetrics();
+  }));
+}
+
+function renderAgenda() {
+  const list = $("agendaList");
+  list.innerHTML = agendaData.map(a =>
+    '<div class="tw-agenda-item ' + (a.done ? "done" : "") + '"><div class="tw-agenda-time">' + a.hora + '</div><div class="tw-agenda-info"><h3>' + a.titulo + '</h3><p>' + a.desc + '</p></div><button type="button" class="tw-btn ' + (a.done ? "tw-btn-secondary" : "tw-btn-primary") + ' tw-btn-sm" data-agenda="' + a.id + '">' + (a.done ? "✓ Completado" : "Marcar check-in") + '</button></div>'
+  ).join("");
+  list.querySelectorAll("button[data-agenda]").forEach(btn => btn.addEventListener("click", () => {
+    const item = agendaData.find(a => a.id === btn.dataset.agenda);
+    if (!item) return;
+    item.done = !item.done;
+    if (agendaData.filter(x => x.done).length >= 3) beneficiosData.forEach(b => { if (b.id === "ben-6" || b.id === "ben-3") b.unlocked = true; });
+    renderAgenda(); renderBeneficios(); updateMetrics();
+  }));
+}
+
+function renderCredential() {
+  $("credNombre").textContent = state.nombre;
+  $("credCohorte").textContent = state.cohorte;
+  $("credCodigo").textContent = state.codigo;
+  $("barcodeText").textContent = state.codigo;
+  $("credTimestamp").textContent = "Actualizado: " + state.updatedAt;
+  $("qrContainer").innerHTML = renderQR(state.codigo + "|" + state.nombre + "|" + state.cohorte);
+  $("barcodeContainer").innerHTML = renderBarcode(state.codigo);
+}
+
+function downloadFile(filename, content, type) {
+  const blob = new Blob([content], { type });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a"); a.href = url; a.download = filename; a.click(); URL.revokeObjectURL(url);
+}
+
+$("searchPlan15").addEventListener("input", renderPlan15);
+$("searchBeneficio").addEventListener("input", renderBeneficios);
+$("filterCategoria").addEventListener("change", renderBeneficios);
+$("filterEstado").addEventListener("change", renderBeneficios);
+$("btnSimulateEval").addEventListener("click", () => {
+  agendaData.forEach(a => a.done = true); beneficiosData.forEach(b => b.unlocked = true);
+  renderAgenda(); renderBeneficios(); updateMetrics();
+  $("credFeedback").textContent = "Evaluación simulada: todos los bloques y beneficios fueron desbloqueados.";
+});
+$("credentialForm").addEventListener("submit", (e) => {
+  e.preventDefault();
+  state.nombre = $("inputNombre").value.trim() || "Participante Invitado";
+  state.cohorte = $("inputCohorte").value;
+  state.codigo = generateCode(state.nombre, state.cohorte);
+  state.updatedAt = new Date().toLocaleString("es-CL");
+  renderCredential();
+  $("credFeedback").textContent = "Credencial actualizada y código escaneable regenerado.";
+});
+$("btnCopyCred").addEventListener("click", async () => {
+  try { await navigator.clipboard.writeText(state.codigo); $("credFeedback").textContent = "Código copiado: " + state.codigo; }
+  catch { $("credFeedback").textContent = "Código: " + state.codigo; }
+});
+$("btnDownloadJson").addEventListener("click", () => {
+  const payload = { ...state, checkIns: agendaData.filter(a => a.done).length, beneficiosActivos: beneficiosData.filter(b => b.saved).map(b => b.marca + " - " + b.descuento) };
+  downloadFile(state.codigo + ".json", JSON.stringify(payload, null, 2), "application/json");
+  $("credFeedback").textContent = "Archivo JSON descargado.";
+});
+$("btnDownloadTxt").addEventListener("click", () => {
+  const txt = ["ECO TACTICAL WILD — CREDENCIAL DIGITAL", "Organización: Promlandchile S.P.A.", "Operador: " + state.nombre, "Cohorte: " + state.cohorte, "Código Único: " + state.codigo, "Actualizado: " + state.updatedAt].join("\n");
+  downloadFile(state.codigo + ".txt", txt, "text/plain");
+  $("credFeedback").textContent = "Archivo TXT descargado.";
+});
+$("contactForm").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const form = e.currentTarget;
+  const feedback = $("contactFeedback");
+  feedback.textContent = "Enviando solicitud…";
+  try {
+    const res = await fetch("/", { method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded" }, body: new URLSearchParams(new FormData(form)).toString() });
+    if (res.ok) { form.reset(); feedback.textContent = "¡Solicitud enviada! Te contactaremos a la brevedad."; }
+    else { feedback.textContent = "No se pudo enviar. Intenta nuevamente o escríbenos a promlandchile@gmail.com."; }
+  } catch {
+    feedback.textContent = "Error de conexión. Puedes escribirnos directamente a promlandchile@gmail.com.";
+  }
+});
+
+renderPlan15(); populateCategories(); renderBeneficios(); renderAgenda(); renderCredential(); updateMetrics();
+</script>
+</body>
+</html>
