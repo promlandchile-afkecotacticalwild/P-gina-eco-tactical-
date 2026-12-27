@@ -1,0 +1,813 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ECO TACTICAL WILD CHILE — Expediciones, Filosofía Salvaje, Alianza GRIE y Plan Operativo</title>
+  <meta name="description" content="Eco Tactical Wild de Promlandchile S.P.A. (Santiago, Chile). Expediciones guiadas, filosofía salvaje, alianza estratégica GRIE (Director Ricardo Javier Avilés), logística de cajas tácticas, plan operativo de 15 puntos, programa intensivo táctico, módulo legal de polígono DGMN (Ley 17.798), beneficios y credencial digital." />
+  <style>
+    :root {
+      /* Paleta Oscuro Carbón y Verde Oliva (Eco Tactical Wild Chile) */
+      --bg-deep: #0d0f0d;
+      --bg-surface: #151915;
+      --bg-card: #1a1f1a;
+      --bg-card-hover: #212821;
+      --border: #2a3128;
+      --border-bright: #3c4738;
+      --accent: #6b7d42;
+      --accent-strong: #4a572c;
+      --accent-lime: #899e57;
+      --text-main: #f0f2ee;
+      --text-muted: #b5bcb0;
+      --text-dim: #7d8578;
+      --warning: #d9a036;
+      --warning-bg: rgba(217, 160, 54, 0.12);
+      --danger: #d96b6b;
+      --radius: 10px;
+      --shadow: 0 12px 32px rgba(0, 0, 0, 0.65);
+      --transition: 0.25s ease;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Inter, Arial, sans-serif;
+      background: radial-gradient(circle at 50% 0%, #1d241b 0%, var(--bg-deep) 58%), var(--bg-deep);
+      color: var(--text-main);
+      line-height: 1.6;
+      min-height: 100vh;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .tw-container {
+      width: min(1160px, 92%);
+      margin: 0 auto;
+    }
+
+    /* Header & Nav */
+    .tw-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(13, 15, 13, 0.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .tw-nav-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem 1rem;
+      min-height: 58px;
+      padding: 0.6rem 0;
+      flex-wrap: nowrap;
+      white-space: nowrap;
+    }
+    .tw-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      text-decoration: none;
+      color: var(--accent-lime);
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .tw-brand-tag {
+      background: linear-gradient(135deg, var(--accent), var(--accent-strong));
+      color: #0d0f0d;
+      padding: 0.2rem 0.5rem;
+      border-radius: 6px;
+      font-size: 0.74rem;
+      font-weight: 900;
+    }
+    .tw-brand-name { font-size: 1.02rem; }
+
+    .tw-nav {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.85rem;
+      flex: 1 1 auto;
+      flex-wrap: nowrap;
+      white-space: nowrap;
+      overflow-x: auto;
+      scrollbar-width: none;
+      min-width: 0;
+      padding: 0 0.5rem;
+    }
+    .tw-nav::-webkit-scrollbar { display: none; }
+    .tw-nav a {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: color var(--transition);
+    }
+    .tw-nav a:hover, .tw-nav a:focus-visible { color: var(--accent-lime); }
+
+    .tw-status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      background: rgba(107, 125, 66, 0.16);
+      border: 1px solid var(--accent-strong);
+      color: var(--accent-lime);
+      padding: 0.28rem 0.72rem;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .tw-status-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--accent-lime);
+      box-shadow: 0 0 6px rgba(137, 158, 87, 0.65);
+    }
+
+    /* Hero */
+    .tw-hero {
+      padding: 3.5rem 0 2.75rem;
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+      align-items: center;
+      gap: clamp(1.5rem, 3vw, 2.5rem);
+    }
+    .tw-hero-content {
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 0.35rem;
+    }
+    .tw-kicker {
+      font-size: 0.76rem;
+      font-weight: 800;
+      letter-spacing: 0.16em;
+      color: var(--accent-lime);
+      text-transform: uppercase;
+      margin-bottom: 0.4rem;
+    }
+    .tw-hero h1 {
+      font-size: clamp(2rem, 4.2vw, 3.2rem);
+      font-weight: 900;
+      letter-spacing: 0.03em;
+      line-height: 1.12;
+      margin-bottom: 1rem;
+      max-width: 22ch;
+      text-transform: uppercase;
+      color: var(--text-main);
+    }
+    .tw-lead {
+      color: var(--text-muted);
+      max-width: 66ch;
+      font-size: 1.03rem;
+      margin-bottom: 1.5rem;
+    }
+    .tw-hero-actions {
+      display: flex;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+    .tw-hero-media {
+      width: 100%;
+      max-width: 100%;
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid var(--border-bright);
+      background: var(--bg-surface);
+      box-shadow: var(--shadow);
+    }
+    .tw-hero-media img {
+      width: 100%;
+      height: auto;
+      display: block;
+      object-fit: cover;
+    }
+
+    /* Buttons */
+    .tw-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      padding: 0.72rem 1.35rem;
+      border-radius: 6px;
+      font-size: 0.86rem;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      border: 1px solid transparent;
+      cursor: pointer;
+      text-decoration: none;
+      transition: transform 0.15s, background var(--transition), border-color var(--transition), color var(--transition);
+    }
+    .tw-btn:active { transform: scale(0.98); }
+    .tw-btn-primary {
+      background: var(--accent);
+      color: #0d0f0d;
+      border-color: var(--accent);
+      box-shadow: 0 6px 18px rgba(107, 125, 66, 0.28);
+    }
+    .tw-btn-primary:hover { background: var(--accent-lime); border-color: var(--accent-lime); }
+    .tw-btn-secondary {
+      background: transparent;
+      color: var(--text-main);
+      border-color: var(--border-bright);
+    }
+    .tw-btn-secondary:hover { background: var(--bg-card-hover); border-color: var(--accent-lime); color: var(--accent-lime); }
+    .tw-btn-sm { padding: 0.45rem 0.85rem; font-size: 0.78rem; }
+
+    /* Sections */
+    .tw-section {
+      padding: 2.75rem 0;
+      border-top: 1px solid var(--border);
+    }
+    .tw-section-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+      margin-bottom: 1.5rem;
+    }
+    .tw-section h2 {
+      font-size: clamp(1.5rem, 2.6vw, 2.1rem);
+      font-weight: 800;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      color: var(--text-main);
+    }
+
+    .tw-summary-metrics { display: flex; gap: 0.65rem; flex-wrap: wrap; }
+    .tw-metric {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      padding: 0.42rem 0.82rem;
+      border-radius: 8px;
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+    .tw-metric strong { color: var(--accent-lime); font-size: 0.98rem; margin-right: 0.25rem; }
+
+    /* Filosofía & GRIE Grid */
+    .tw-philosophy-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.1rem;
+      margin-top: 1.5rem;
+    }
+    .tw-phil-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      border-radius: var(--radius);
+      padding: 1.25rem;
+    }
+    .tw-phil-card h3 {
+      font-size: 0.98rem;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--accent-lime);
+      margin-bottom: 0.45rem;
+    }
+    .tw-phil-card p { font-size: 0.9rem; color: var(--text-muted); }
+
+    /* Meta strip */
+    .tw-org-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 0.9rem;
+      margin-top: 1.25rem;
+    }
+    .tw-org-box {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 0.9rem 1.05rem;
+    }
+    .tw-org-label {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--text-dim);
+      font-weight: 700;
+      margin-bottom: 0.2rem;
+    }
+    .tw-org-val { font-size: 0.92rem; color: var(--text-main); font-weight: 600; }
+
+    /* Modalidades & Cajas */
+    .tw-modalidades-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 1.2rem;
+    }
+    .tw-mod-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.35rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      box-shadow: var(--shadow);
+    }
+    .tw-mod-card.featured {
+      border-color: var(--accent);
+      background: linear-gradient(160deg, #1b2217 0%, #121512 100%);
+    }
+    .tw-mod-img {
+      width: 100%;
+      height: 195px;
+      object-fit: cover;
+      border-radius: 7px;
+      border: 1px solid var(--border);
+      background: var(--bg-surface);
+    }
+    .tw-mod-list {
+      list-style: none;
+      display: grid;
+      gap: 0.45rem;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+    .tw-mod-list li::before { content: "▸ "; color: var(--accent-lime); font-weight: 800; }
+
+    /* Alert Banner */
+    .tw-alert-box {
+      background: var(--warning-bg);
+      border: 1px solid rgba(217, 160, 54, 0.45);
+      border-left: 4px solid var(--warning);
+      border-radius: var(--radius);
+      padding: 1.1rem 1.25rem;
+      margin-bottom: 1.4rem;
+      font-size: 0.92rem;
+      color: #f6e7c1;
+    }
+    .tw-alert-box strong { color: var(--warning); }
+
+    /* 15-Point Grid */
+    .tw-plan-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+      gap: 1rem;
+    }
+    .tw-plan-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.15rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      transition: border-color var(--transition), transform 0.15s;
+    }
+    .tw-plan-card:hover { border-color: var(--accent); transform: translateY(-2px); }
+    .tw-plan-num {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.78rem;
+      font-weight: 800;
+      color: var(--accent-lime);
+      letter-spacing: 0.08em;
+    }
+    .tw-plan-card h3 { font-size: 1.02rem; color: var(--text-main); }
+    .tw-plan-card p { font-size: 0.88rem; color: var(--text-muted); }
+
+    /* Filters & Inputs */
+    .tw-filters {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 0.9rem;
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      padding: 1rem;
+      border-radius: var(--radius);
+      margin-bottom: 1.4rem;
+    }
+    .tw-filter-group { display: flex; flex-direction: column; gap: 0.35rem; }
+    .tw-filter-group label {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--text-dim);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+    .tw-filter-group input,
+    .tw-filter-group select,
+    .tw-filter-group textarea {
+      background: var(--bg-deep);
+      color: var(--text-main);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 0.62rem 0.78rem;
+      font-size: 0.92rem;
+      font-family: inherit;
+      outline: none;
+    }
+    .tw-filter-group input:focus,
+    .tw-filter-group select:focus,
+    .tw-filter-group textarea:focus {
+      border-color: var(--accent-lime);
+      box-shadow: 0 0 0 2px rgba(137, 158, 87, 0.22);
+    }
+
+    /* Cards Grid */
+    .tw-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 1.1rem;
+    }
+    .tw-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      box-shadow: var(--shadow);
+      transition: transform 0.18s, border-color var(--transition);
+    }
+    .tw-card:hover { transform: translateY(-2px); border-color: var(--accent); }
+    .tw-card-top { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; }
+    .tw-brand-label { font-size: 0.82rem; font-weight: 700; color: var(--accent-lime); }
+    .tw-badge {
+      padding: 0.2rem 0.58rem;
+      border-radius: 999px;
+      font-size: 0.7rem;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      align-self: flex-start;
+    }
+    .tw-badge-unlocked { background: rgba(107, 125, 66, 0.18); color: var(--accent-lime); border: 1px solid var(--accent-strong); }
+    .tw-badge-locked { background: rgba(217, 160, 54, 0.14); color: var(--warning); border: 1px solid rgba(217, 160, 54, 0.45); }
+    .tw-badge-wallet { background: rgba(137, 158, 87, 0.2); color: var(--accent-lime); border: 1px solid var(--accent-lime); }
+
+    .tw-card h3 { font-size: 1.06rem; color: var(--text-main); }
+    .tw-card p { font-size: 0.88rem; color: var(--text-muted); flex: 1; }
+    .tw-card-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.78rem;
+      color: var(--text-dim);
+      border-top: 1px solid var(--border);
+      padding-top: 0.65rem;
+    }
+    .tw-discount { font-size: 1.12rem; font-weight: 900; color: var(--accent-lime); }
+
+    /* Price Tag for Logistics Boxes */
+    .tw-price-tag {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 1.15rem;
+      font-weight: 900;
+      color: var(--accent-lime);
+      margin-top: auto;
+      padding-top: 0.65rem;
+      border-top: 1px solid var(--border);
+    }
+
+    /* Agenda */
+    .tw-agenda-list { display: grid; gap: 0.85rem; }
+    .tw-agenda-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent-strong);
+      border-radius: var(--radius);
+      padding: 1rem 1.2rem;
+    }
+    .tw-agenda-item.done { border-left-color: var(--accent-lime); background: #1d241a; }
+    .tw-agenda-time { font-weight: 800; color: var(--accent-lime); font-size: 0.94rem; min-width: 112px; }
+    .tw-agenda-info { flex: 1; min-width: 220px; }
+    .tw-agenda-info h3 { font-size: 1.01rem; margin-bottom: 0.15rem; }
+    .tw-agenda-info p { font-size: 0.88rem; color: var(--text-muted); }
+
+    /* Credential & Contact */
+    .tw-credential-layout {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+      gap: 1.5rem;
+      align-items: start;
+    }
+    .tw-credential-card {
+      background: linear-gradient(145deg, #181e16 0%, #0d0f0d 100%);
+      border: 1.5px solid var(--border-bright);
+      border-radius: 16px;
+      padding: 1.5rem;
+      box-shadow: 0 18px 42px rgba(0, 0, 0, 0.72), inset 0 1px 0 rgba(137, 158, 87, 0.22);
+      display: flex;
+      flex-direction: column;
+      gap: 1.1rem;
+    }
+    .tw-cred-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.75rem;
+    }
+    .tw-cred-org { font-size: 0.74rem; font-weight: 800; letter-spacing: 0.1em; color: var(--text-muted); }
+    .tw-cred-body { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.9rem; }
+    .tw-cred-label { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.08em; color: var(--text-dim); text-transform: uppercase; }
+    .tw-cred-value { font-size: 0.96rem; font-weight: 700; color: var(--text-main); }
+    .tw-cred-code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 1rem; font-weight: 800; color: var(--accent-lime); }
+
+    .tw-codes-strip {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      background: #f5f5f0;
+      padding: 0.85rem;
+      border-radius: 10px;
+      color: #0d0f0d;
+    }
+    .tw-qr-box svg { width: 84px; height: 84px; display: block; }
+    .tw-barcode-box { flex: 1; text-align: center; }
+    .tw-barcode-box svg { width: 100%; max-width: 220px; height: 60px; display: block; margin: 0 auto; }
+    .tw-barcode-label { font-family: ui-monospace, monospace; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.12em; margin-top: 0.25rem; color: #0d0f0d; }
+    .tw-cred-footer {
+      display: flex;
+      justify-content: space-between;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+      font-size: 0.78rem;
+      color: var(--text-dim);
+      border-top: 1px solid var(--border);
+      padding-top: 0.7rem;
+    }
+
+    .tw-cred-form {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+    .tw-cred-form h3 { font-size: 1.1rem; color: var(--text-main); text-transform: uppercase; letter-spacing: 0.04em; }
+    .tw-cred-actions { display: flex; flex-wrap: wrap; gap: 0.65rem; }
+    .tw-feedback { font-size: 0.88rem; color: var(--accent-lime); min-height: 1.2em; }
+
+    /* Galería operativa */
+    .tw-media-showcase {
+      margin: 1.5rem 0 2rem;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--border-bright);
+      background: var(--bg-surface);
+      box-shadow: 0 18px 42px rgba(0, 0, 0, 0.55);
+    }
+    .tw-media-showcase img {
+      display: block;
+      width: 100%;
+      height: auto;
+      max-height: 440px;
+      object-fit: cover;
+      object-position: center;
+      filter: contrast(1.06) brightness(0.9) saturate(0.95);
+    }
+    .tw-media-caption {
+      padding: 0.75rem 1rem;
+      font-size: 0.85rem;
+      letter-spacing: 0.04em;
+      color: var(--text-muted);
+      border-top: 1px solid var(--border);
+      background: linear-gradient(180deg, rgba(21, 25, 21, 0.96), rgba(13, 15, 13, 0.98));
+    }
+    .tw-media-caption strong { color: var(--text-main); }
+
+    .tw-footer {
+      padding: 2rem 0 3rem;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      font-size: 0.84rem;
+      color: var(--text-dim);
+    }
+    .tw-footer p + p { margin-top: 0.35rem; opacity: 0.85; }
+
+    @media (max-width: 900px) {
+      .tw-nav-wrap { flex-wrap: wrap; gap: 0.55rem 0.75rem; padding: 0.6rem 0; white-space: normal; }
+      .tw-brand { order: 1; }
+      .tw-status-pill { order: 2; padding: 0.24rem 0.62rem; font-size: 0.72rem; }
+      .tw-nav {
+        order: 3;
+        flex: 1 0 100%;
+        width: 100%;
+        justify-content: flex-start;
+        flex-wrap: wrap;
+        gap: 0.45rem 0.85rem;
+        padding: 0.45rem 0 0.1rem;
+        border-top: 1px solid var(--border);
+        overflow-x: visible;
+        white-space: normal;
+      }
+      .tw-nav a { font-size: 0.8rem; padding: 0.15rem 0; }
+    }
+    @media (max-width: 820px) {
+      .tw-hero { grid-template-columns: 1fr; text-align: center; }
+      .tw-hero-content, .tw-hero-actions { align-items: center; justify-content: center; }
+    }
+  </style>
+</head>
+<body>
+  <header class="tw-header">
+    <div class="tw-container tw-nav-wrap">
+      <a class="tw-brand" href="#inicio">
+        <span class="tw-brand-tag">ECO</span>
+        <span class="tw-brand-name">Tactical Wild Chile</span>
+      </a>
+      <nav class="tw-nav" aria-label="Navegación principal">
+        <a href="#filosofia">Filosofía</a>
+        <a href="#modalidades">Expediciones</a>
+        <a href="#plan-15">Plan 15</a>
+        <a href="#programa-intensivo">Intensivo</a>
+        <a href="#alianza-grie">Alianza GRIE</a>
+        <a href="#logistica-cajas">Logística</a>
+        <a href="#poligono-legal">Polígono</a>
+        <a href="#beneficios">Beneficios</a>
+        <a href="#agenda-basecamp">Agenda</a>
+        <a href="#credencial">Credencial</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <div class="tw-status-pill" id="walletStatusBadge">
+        <span class="tw-status-dot"></span>
+        <span id="walletStatusText">0 beneficios activos</span>
+      </div>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <!-- Hero -->
+    <section class="tw-hero tw-container">
+      <div class="tw-hero-content">
+        <p class="tw-kicker">ECO TACTICAL WILD CHILE // EXPEDICIONES &amp; FILOSOFÍA SALVAJE</p>
+        <h1>Expediciones Guiadas y Criterio de Terreno en Chile</h1>
+        <p class="tw-lead">
+          Conexión auténtica con la naturaleza extrema de Chile. Expediciones guiadas por cohortes, desafíos corporativos,
+          acondicionamiento táctico intensivo, respaldo técnico GRIE y módulo opcional certificado de polígono bajo Ley N° 17.798.
+        </p>
+        <div class="tw-hero-actions">
+          <a class="tw-btn tw-btn-primary" href="#modalidades">Ver Expediciones →</a>
+          <a class="tw-btn tw-btn-secondary" href="#alianza-grie">Alianza GRIE</a>
+          <a class="tw-btn tw-btn-secondary" href="#credencial">Credencial Digital</a>
+        </div>
+      </div>
+      <div class="tw-hero-media">
+        <img src="portada.jpg" alt="Eco Tactical Wild — Operación en terreno en Santiago, Chile" loading="eager" />
+      </div>
+    </section>
+
+    <!-- Filosofía y Misión -->
+    <section id="filosofia" class="tw-section tw-container" aria-labelledby="filosofia-title">
+      <div class="tw-section-head">
+        <div>
+          <p class="tw-kicker">FILOSOFÍA SALVAJE // PROMLANDCHILE S.P.A.</p>
+          <h2 id="filosofia-title">Filosofía y Misión</h2>
+        </div>
+      </div>
+      <p class="tw-lead">
+        En <strong>Eco Tactical Wild Chile</strong> entendemos el terreno como un espacio de aprendizaje real, respeto
+        ambiental y fortaleza colectiva. Operamos bajo el marco de <strong>Promlandchile S.P.A.</strong> (empresa con años de trayectoria
+        que ha retomado su línea de marketing y eventos, con sitio institucional en desarrollo).
+      </p>
+      <div class="tw-philosophy-grid">
+        <article class="tw-phil-card">
+          <h3>01. Criterio de Terreno</h3>
+          <p>Cada expedición se planifica con reconocimiento previo, control por células y protocolos de seguridad adaptados al clima y relieve de Chile.</p>
+        </article>
+        <article class="tw-phil-card">
+          <h3>02. Mínimo Impacto (Eco)</h3>
+          <p>Promovemos el respeto absoluto por los ecosistemas urbanos y cordilleranos: técnicas limpias, manejo responsable del fuego y cero rastro.</p>
+        </article>
+        <article class="tw-phil-card">
+          <h3>03. Cohesión Real</h3>
+          <p>El desafío compartido fortalece el liderazgo, la comunicación bajo presión y la confianza entre personas, cohortes y equipos corporativos.</p>
+        </article>
+      </div>
+      <div class="tw-org-grid">
+        <div class="tw-org-box">
+          <div class="tw-org-label">Organización</div>
+          <div class="tw-org-val">Promlandchile S.P.A.</div>
+        </div>
+        <div class="tw-org-box">
+          <div class="tw-org-label">Productor General / CEO</div>
+          <div class="tw-org-val">Patricio Agustín Garcés Bagnara</div>
+        </div>
+        <div class="tw-org-box">
+          <div class="tw-org-label">Ubicación</div>
+          <div class="tw-org-val">Santiago, Región Metropolitana, Chile</div>
+        </div>
+        <div class="tw-org-box">
+          <div class="tw-org-label">Contacto</div>
+          <div class="tw-org-val">+56 9 2808 7827 · promlandchile@gmail.com</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Modalidades y Expediciones -->
+    <section id="modalidades" class="tw-section tw-container" aria-labelledby="modalidades-title">
+      <div class="tw-section-head">
+        <div>
+          <p class="tw-kicker">ESQUEMAS OPERATIVOS // B2B &amp; COHORTES</p>
+          <h2 id="modalidades-title">Expediciones y Estadías Corporativas</h2>
+        </div>
+      </div>
+      <figure class="tw-media-showcase">
+        <img src="equipo.jpg" alt="Eco Tactical Wild — Trabajo en equipo y cohesión operativa en terreno" loading="lazy" />
+        <figcaption class="tw-media-caption"><strong>Equipo en Terreno:</strong> Dinámicas de liderazgo, comunicación y cohesión para cohortes corporativas y equipos.</figcaption>
+      </figure>
+      <div class="tw-modalidades-grid">
+        <article class="tw-mod-card">
+          <span class="tw-badge tw-badge-unlocked">Estándar Mismo Día</span>
+          <h3>Operación Regular sin Pernoctación</h3>
+          <p style="color: var(--text-muted); font-size: 0.92rem;">Jornadas urbanas y en terreno en Santiago y la Región Metropolitana que concluyen el mismo día con retorno al hogar.</p>
+          <ul class="tw-mod-list">
+            <li>Base Camp operativo (encuentro, logística, hidratación y cierre).</li>
+            <li>Misión Nocturna Urbana (3–4 h, 20–40 personas en células de 10–12).</li>
+            <li>Operación Fin de Semana por Cohortes (20–30 participantes).</li>
+            <li>Desafío Corporativo Express (15 a 60+ personas en escuadras de 6–10).</li>
+          </ul>
+        </article>
+        <article class="tw-mod-card featured">
+          <span class="tw-badge tw-badge-wallet">Extendido B2B Con Pernocta</span>
+          <h3>Estadías Corporativas y Fines de Semana</h3>
+          <p style="color: var(--text-muted); font-size: 0.92rem;">Programa para gerencias, jefaturas y equipos de empresa con jornadas extendidas y pernocta.</p>
+          <ul class="tw-mod-list">
+            <li>Campamento equipado en terreno o alojamiento y alimentación completa.</li>
+            <li>Dinámicas de liderazgo, cohesión de equipos y bienestar organizacional.</li>
+            <li>Planificación y cotización a medida según tamaño y objetivos B2B.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Plan Operativo de 15 Puntos -->
+    <section id="plan-15" class="tw-section tw-container" aria-labelledby="plan15-title">
+      <div class="tw-section-head">
+        <div>
+          <p class="tw-kicker">ARQUITECTURA MAESTRA // DICIEMBRE 2026</p>
+          <h2 id="plan15-title">Plan Operativo de 15 Puntos</h2>
+        </div>
+        <div class="tw-filter-group" style="min-width: 240px;">
+          <label for="searchPlan15">Filtrar puntos</label>
+          <input type="search" id="searchPlan15" placeholder="Buscar seguridad, equipo, roles..." />
+        </div>
+      </div>
+      <div id="plan15Grid" class="tw-plan-grid"></div>
+    </section>
+
+    <!-- Programa Intensivo Militarizado -->
+    <section id="programa-intensivo" class="tw-section tw-container" aria-labelledby="intensivo-title">
+      <div class="tw-section-head">
+        <div>
+          <p class="tw-kicker">MÓDULO DEDICADO // ALTA INTENSIDAD Y DISCIPLINA</p>
+          <h2 id="intensivo-title">Programa Intensivo de Entrenamiento Táctico</h2>
+        </div>
+        <span class="tw-badge tw-badge-wallet">Supervisión Certificada</span>
+      </div>
+      <p class="tw-lead">
+        Módulo opcional estructurado de acondicionamiento físico y táctico de alta intensidad orientado a preparación operativa,
+        resiliencia situacional y ejecución disciplinada en equipo bajo estricta seguridad.
+      </p>
+      <div class="tw-modalidades-grid">
+        <article class="tw-mod-card">
+          <h3>1. Acondicionamiento Físico de Alta Intensidad</h3>
+          <ul class="tw-mod-list">
+            <li>Circuitos tácticos funcionales: calistenia, transporte con carga y sprints cortos.</li>
+            <li>Calentamiento dinámico obligatorio, control de esfuerzo, hidratación y vuelta a la calma.</li>
+          </ul>
+        </article>
+        <article class="tw-mod-card">
+          <h3>2. Defensa Personal y Krav Maga</h3>
+          <ul class="tw-mod-list">
+            <li>Conciencia situacional y desescalada temprana priorizando evasión y desenganche rápido.</li>
+            <li>Fundamentos de Krav Maga basados en reflejos naturales y salida segura bajo supervisión.</li>
+          </ul>
+        </article>
+        <article class="tw-mod-card">
+          <h3>3. Pistas de Obstáculos y Terreno</h3>
+          <ul class="tw-mod-list">
+            <li>Circuitos urbanos y naturales autorizados: equilibrio, arrastre bajo, agilidad y relevos.</li>
+            <li>Adaptación nocturna con linternas frontales para coordinación y comunicación clara.</li>
+          </ul>
+        </article>
+        <article class="tw-mod-card featured">
+          <h3>4. Seguridad, Escalamiento y Credencial</h3>
+          <ul class="tw-mod-list">
+            <li>Personal certificado junto al Oficial de Seguridad y Primeros Aux
